@@ -390,7 +390,7 @@ const GenerateImage = ({
                         width: "100%",
                       }}
                     >
-                       8850427013 <br/> 7262889526
+                       8850427013
                     </p>
                   </div>
 
@@ -399,7 +399,6 @@ const GenerateImage = ({
                       display: "flex",
                       flexDirection: "column",
                       marginRight: -120,
-                      marginTop: 25,
                     }}
                   >
                     <p
